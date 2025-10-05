@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  text-align: center;
+  color: #333;
+}
+
+h1 {
+  margin: 20px auto;
+}
+
+#map-container {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+svg#map {
+  width: 100%;
+  height: 600px;
+  border: 1px solid #ddd;
+  background: #fff;
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+footer {
+  margin: 20px auto;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.region {
+  stroke: #333;
+  stroke-width: 0.5px;
+  cursor: pointer;
+}
+
+.legend text {
+  font-size: 12px;
+  fill: #333;
+}
+
